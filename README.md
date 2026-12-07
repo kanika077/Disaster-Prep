@@ -1,32 +1,29 @@
-Spark-Up – Disaster Education & Management System
+# Disaster-Prep – Disaster Preparedness & Response Education System
 
-Spark-Up is a web-based Disaster Education and Emergency Response prototype developed for Smart India Hackathon (SIH).
-The platform helps users learn disaster preparedness through interactive modules, quizzes, simulations, and emergency tools such as shelter location mapping and panic alerts.
+**Disaster-Prep** is a web-based disaster preparedness and emergency response education platform designed for schools and colleges, developed for the Smart India Hackathon (SIH). It helps students, teachers, and campus communities build readiness through interactive learning modules, quizzes, simulations, and emergency tools.
 
-The system aims to improve awareness, preparedness, and quick response during disasters.
+## Features
+- **Learning Modules:** Interactive lessons on earthquake, flood, and fire safety.
+- **Knowledge Base:** Guides on emergency kits, first aid, and disaster awareness.
+- **Quiz System:** Assessments to test understanding of disaster preparedness and safety protocols.
+- **Survival Simulation Game:** Scenario-based practice for quick decision-making during emergencies.
+- **Interactive Map:** Displays safe shelters and assembly zones using Leaflet.js and OpenStreetMap.
+- **Locate Me:** Shows real-time user location via the Browser Geolocation API.
+- **Panic Alert:** Simulated emergency alert with location sharing.
+- **Teacher Dashboard:** Enables faculty to track student learning progress and share alerts.
+- **Progress Tracking:** Monitors completed modules, quiz scores, and earned badges.
 
-Features
-Learning Modules – Educational content on earthquake, flood, and fire safety.
-Knowledge Base – Guides on emergency kits, first aid, and disaster awareness.
-Quiz System – Test user understanding of disaster management concepts.
-Survival Simulation Game – Interactive practice for emergency decision-making.
-Interactive Map – Displays safe shelters using Leaflet.js and OpenStreetMap.
-Locate Me – Shows the user's real-time location using Geolocation API.
-Panic Alert – Simulated emergency alert with location sharing
-Teacher Dashboard – Allows teachers to monitor student progress and send alerts.
-Progress Tracking – Tracks modules, quiz scores, and badges.
+## Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- Leaflet.js
+- OpenStreetMap
+- Browser Geolocation API
+- LocalStorage
 
-Technologies Used
-HTML5
-CSS3
-JavaScript
-Leaflet.js
-OpenStreetMap
-Browser Geolocation API
-LocalStorage
+## Objective
+To strengthen disaster awareness, readiness, and rapid response in schools and colleges by combining structured educational resources with practical emergency response tools.
 
-Objective
-The objective of this project is to enhance disaster awareness and preparedness by providing an interactive platform that combines learning resources with emergency response tools.
-
-Developed For
-Smart India Hackathon (SIH) – Disaster Management Theme
+## Context
+Developed for **Smart India Hackathon (SIH)** – Disaster Management Theme.
